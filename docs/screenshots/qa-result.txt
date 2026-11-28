@@ -1,0 +1,151 @@
+QA: 146 passed, 4 failed
+PASS  Scene ready (terrain, outpost, astronaut)
+PASS  Vaulted roof: solid up to its ridge   [3.87 m]
+PASS  Hub dome: solid up to its top (the skylight too)   [9.31 m]
+PASS  Vaulted roof: the collider follows the curve down to the eaves   [3.27 m]
+PASS  Tunnel tube: solid up to its drawn top   [3.22 m]
+PASS  Tunnel tube: its round sides block you
+PASS  Closing the home screen starts the game, walking
+PASS  Sol 1 starts at 07:00   [7.00]
+PASS  The astronaut starts in front of the oxygen tree, not on it   [(0.00, 0.05, 3.60)]
+PASS  The oxygen spirit tree stands in the middle of the hub
+PASS  The tree's light orbs float around the dome   [0.27]
+PASS  The clock runs about 98x real time   [199 game s in 2 real s]
+PASS  Sliding doors in every doorway   [9 doors]
+PASS  Door 0 (Airlock @ 0.0,16.9) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 0 (Airlock @ 0.0,16.9) side -1: doorway clear when open
+PASS  Door 0 (Airlock @ 0.0,16.9) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 0 (Airlock @ 0.0,16.9) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 0 (Airlock @ 0.0,16.9) side 1: doorway clear when open
+PASS  Door 0 (Airlock @ 0.0,16.9) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 0 (Airlock @ 0.0,16.9): shut door blocks walking   [ended 0.63 m]
+PASS  Door 1 (Airlock @ 0.0,13.1) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 1 (Airlock @ 0.0,13.1) side -1: doorway clear when open
+PASS  Door 1 (Airlock @ 0.0,13.1) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 1 (Airlock @ 0.0,13.1) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 1 (Airlock @ 0.0,13.1) side 1: doorway clear when open
+PASS  Door 1 (Airlock @ 0.0,13.1) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 1 (Airlock @ 0.0,13.1): shut door blocks walking   [ended 0.63 m]
+PASS  Door 2 (Greenhouse @ 0.0,-6.8) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 2 (Greenhouse @ 0.0,-6.8) side -1: doorway clear when open
+PASS  Door 2 (Greenhouse @ 0.0,-6.8) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 2 (Greenhouse @ 0.0,-6.8) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 2 (Greenhouse @ 0.0,-6.8) side 1: doorway clear when open
+PASS  Door 2 (Greenhouse @ 0.0,-6.8) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 2 (Greenhouse @ 0.0,-6.8): shut door blocks walking   [ended 0.63 m]
+PASS  Door 3 (Garage @ 7.3,0.0) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 3 (Garage @ 7.3,0.0) side -1: doorway clear when open
+PASS  Door 3 (Garage @ 7.3,0.0) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 3 (Garage @ 7.3,0.0) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 3 (Garage @ 7.3,0.0) side 1: doorway clear when open
+PASS  Door 3 (Garage @ 7.3,0.0) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 3 (Garage @ 7.3,0.0): shut door blocks walking   [ended 0.63 m]
+PASS  Door 4 (Resources @ -7.3,0.0) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 4 (Resources @ -7.3,0.0) side -1: doorway clear when open
+PASS  Door 4 (Resources @ -7.3,0.0) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 4 (Resources @ -7.3,0.0) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 4 (Resources @ -7.3,0.0) side 1: doorway clear when open
+PASS  Door 4 (Resources @ -7.3,0.0) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 4 (Resources @ -7.3,0.0): shut door blocks walking   [ended 0.63 m]
+PASS  Door 5 (Reception @ 0.0,-5.6) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 5 (Reception @ 0.0,-5.6) side -1: doorway clear when open
+PASS  Door 5 (Reception @ 0.0,-5.6) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 5 (Reception @ 0.0,-5.6) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 5 (Reception @ 0.0,-5.6) side 1: doorway clear when open
+PASS  Door 5 (Reception @ 0.0,-5.6) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 5 (Reception @ 0.0,-5.6): shut door blocks walking   [ended 0.63 m]
+PASS  Door 6 (Reception @ -5.6,0.0) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 6 (Reception @ -5.6,0.0) side -1: doorway clear when open
+PASS  Door 6 (Reception @ -5.6,0.0) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 6 (Reception @ -5.6,0.0) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 6 (Reception @ -5.6,0.0) side 1: doorway clear when open
+PASS  Door 6 (Reception @ -5.6,0.0) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 6 (Reception @ -5.6,0.0): shut door blocks walking   [ended 0.63 m]
+PASS  Door 7 (Reception @ 0.0,5.6) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 7 (Reception @ 0.0,5.6) side -1: doorway clear when open
+PASS  Door 7 (Reception @ 0.0,5.6) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 7 (Reception @ 0.0,5.6) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 7 (Reception @ 0.0,5.6) side 1: doorway clear when open
+PASS  Door 7 (Reception @ 0.0,5.6) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 7 (Reception @ 0.0,5.6): shut door blocks walking   [ended 0.63 m]
+PASS  Door 8 (Reception @ 5.6,0.0) side -1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 8 (Reception @ 5.6,0.0) side -1: doorway clear when open
+PASS  Door 8 (Reception @ 5.6,0.0) side -1: can walk through when open   [ended -2.00 m]
+PASS  Door 8 (Reception @ 5.6,0.0) side 1: shut when away, opens on approach   [shut=0.00 open=1.00]
+PASS  Door 8 (Reception @ 5.6,0.0) side 1: doorway clear when open
+PASS  Door 8 (Reception @ 5.6,0.0) side 1: can walk through when open   [ended -2.00 m]
+PASS  Door 8 (Reception @ 5.6,0.0): shut door blocks walking   [ended 0.63 m]
+PASS  Sowing refuses without the shovel   [You need: Shovel (tool shed in the greenhouse). Look at it on the tool shed and press E to add it to your hotbar.]
+PASS  Every hand tool is on a rack in the base   [3]
+PASS  Sprayer: reachable standing spot
+PASS  Sprayer: looking at it selects it   [hydro_sprayer]
+PASS  Sprayer: picked up into its hotbar slot and shown in hand   [Picked up the Sprayer (slot ?). Water growing plots; they grow while the soil is moist. | active=True carried=True selected=hydro_sprayer view=True main=Main Camera child=True blocked=False home=False inHand=True visible=True]
+PASS  Shovel: reachable standing spot
+FAIL  Shovel: looking at it selects it   [work_lamp]
+PASS  Shovel: picked up into its hotbar slot and shown in hand   [Picked up the Shovel (slot ?). Sow seeds in empty plots. R picks the seed. | active=True carried=True selected=regolith_shovel view=True main=Main Camera child=True blocked=False home=False inHand=True visible=True]
+PASS  Work Lamp: reachable standing spot
+PASS  Work Lamp: looking at it selects it   [work_lamp]
+PASS  Work Lamp: picked up into its hotbar slot and shown in hand   [Picked up the Work Lamp (slot ?). Click to switch the light on or off. | active=True carried=True selected=work_lamp view=True main=Main Camera child=True blocked=False home=False inHand=True visible=True]
+PASS  The hotbar fills in pickup order   [crop_lettuce,hydro_sprayer,regolith_shovel,work_lamp]
+PASS  Selecting the Shovel puts it in hand   [regolith_shovel]
+PASS  Pressing 1 again puts the Shovel away (empty hands)
+PASS  Pressing 1 once more takes it back in hand
+FAIL  Looking at the sprayer's bay offers E to put it back   [nothing]
+PASS  Putting back the sprayer leaves the other tools in the hotbar   [Put the Sprayer back on the shed.]
+PASS  Tools go back on the shed; hands and hotbar empty   [Put the Sprayer back on the shed.]
+PASS  All three tools can be taken from the shed again   [3 carried]
+PASS  Greenhouse detected   [greenhouse]
+PASS  24 greenhouse plots, each inside its bed   [24]
+PASS  Start: 6 open plots, 30 credits, 3 lettuce seeds   [6 plots, 30 cr]
+PASS  Seed shop kiosk in storage
+FAIL  Looking at the kiosk offers E to open the shop   [nothing d=1.88 angle=22 usable=True local=(-10.60, 0.00, 1.20)]
+PASS  The shop opens, frees the cursor and stops walking
+PASS  Buy tomato seeds for 25 credits   [Bought tomato seeds.]
+PASS  Can't buy what you can't afford   [Not enough credits.]
+PASS  Closing the shop returns to walking
+PASS  Shovel sows the three lettuce seeds   [0 left]
+PASS  R switches the shovel to tomato seeds   [tomato]
+PASS  Locked plots refuse sowing   [Locked plot. Buy more plots at the seed shop]
+PASS  A dry plot does not grow   [0.00]
+PASS  Sprayer waters a plot   [Watered. Ripe in 60 s.]
+PASS  A watered lettuce shows its ripening timer   [0:30]
+PASS  One watering: lettuce ripe in 30 s, tomato half grown   [1.00 / 0.50]
+PASS  Crops show their stage: ripe lettuce, unripe (green) tomato
+PASS  Looking at a ripe plant offers E to pick it   [pick this lettuce]
+PASS  Picking moves crops to the basket and frees the plot   [5 lettuce]
+PASS  Eating a crop refills food   [Ate a lettuce.]
+PASS  A picked lettuce goes in the hotbar and can be eaten from the hand   [eat the lettuce]
+PASS  Eating the lettuce in hand refills food   [Ate a lettuce.]
+FAIL  Water wing: E at the pump offers a drink   [nothing]
+PASS  Pumping water refills the water bar   [Drank water.]
+PASS  The rover is parked in the garage   [(14.9, 0.0, 0.0)]
+PASS  The closed garage door blocks the way out
+PASS  Looking at the garage door offers E to open it   [open the garage door]
+PASS  The garage door rolls up and clears the way out
+PASS  The rover's wheels leave tyre marks   [58]
+PASS  Tyre marks are laid on the open terrain too   [96]
+PASS  E closes the garage door again
+PASS  The garage door opens by itself as the rover drives up   [driving]
+PASS  It closes again once the rover is parked and left
+PASS  The rover charges while parked in the hangar   [50% -> 52%]
+PASS  Sell 1 sells just one lettuce   [Sold 1 lettuce for 15 credits.]
+PASS  Sell all sells the rest, 15 credits each   [Sold 2 lettuce for 30 credits.]
+PASS  Add 2 plots for 150 credits (next 200)   [Greenhouse expanded to 8 plots.]
+PASS  A bought plot can be sown   [lettuce]
+PASS  Looking at the console chair offers E to sit   [sit down]
+PASS  Sitting lowers the astronaut onto the chair   [(-14.70, -0.36, 0.15)]
+PASS  E again stands you back up
+PASS  Looking at the crew bunk offers E to sleep   [sleep until 07:00]
+PASS  The bunk puts the astronaut to sleep   [Sleeping until 07:00.]
+PASS  Asleep, the astronaut lies in the crew bunk   [(0.68, 0.00, -0.73)]
+PASS  Jumping gets you out of bed   [Up already.]
+PASS  Sleep ends at 07:00   [7.00]
+PASS  Astronaut still alive after the garden loop
+PASS  Oxygen drains outside (25 per hour)   [75.0]
+PASS  Oxygen refills inside   [100.0]
+PASS  Food and water drain over time
+PASS  Running out of oxygen ends the game   [You ran out of oxygen outside.]
+PASS  Pause menu and end screens exist
+PASS  Tool hotbar HUD exists
+PASS  Pause menu pauses the mission
+PASS  Closing the pause menu resumes the mission
