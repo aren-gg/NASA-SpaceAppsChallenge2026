@@ -5,45 +5,38 @@
 Marsivity is a Unity survival and mission-training game. You play an astronaut at an outpost near Curiosity's Bradbury Landing site. You split limited power between life support, temperature and radiation shielding. You also grow food, ride out dust storms and solar flares, and drive a rover out to do field science. The terrain, radiation, temperature and solar events come from real mission datasets.
 
 <p align="center">
-  <img src="tools/ui_mockups/bg/hangar_tracks.png" alt="The astronaut standing outside the outpost garage at dusk, with solar panels and habitat modules behind" width="80%">
+  <img src="docs/screenshots/screen_home.png" alt="The Marsivity title screen over the outpost's command dome and wings" width="90%">
 </p>
 
 ---
 
 ## Screenshots
 
-### In the game
+All screenshots are from the game itself, captured by its built-in play-through mode (see [Taking screenshots](#taking-screenshots)).
+
+### Life at the outpost
+
+![The HUD in the resources wing: sol clock, life-support bars, credits and the tool hotbar](docs/screenshots/screen_hud.png)
+
+*The HUD: sol and time (top left), life support with oxygen, water and food (bottom left), credits, and the tool hotbar.*
 
 | | |
 | --- | --- |
-| ![The astronaut in the central hub under the dome tree, with doors to Garage-03 and Resources-02](tools/ui_mockups/bg/hub_tree.png) | ![The outpost garage at night, seen from the surface](tools/ui_mockups/bg/hangar_tracks.png) |
-| **Command hub.** The central dome, with the tree and doors to each wing. | **On the surface.** The garage, solar array and habitat modules at dusk. |
-| ![The resources room, seen from the rover seat, with the water tank and seed counter](tools/ui_mockups/bg/resources_room.png) | ![The astronaut at the sprayer, shovel and lamp racks in the greenhouse](tools/ui_mockups/bg/tool_shed.png) |
-| **Resources room.** The water supply and the seed counter. | **Tool racks.** Pick up a tool with **E** and it goes onto your hotbar. |
+| ![The seed shop: buy lettuce, tomato and watermelon seeds, add plots and sell the harvest](docs/screenshots/screen_shop.png) | ![The astronaut at the greenhouse tool shed, with a prompt to add the shovel to the hotbar](docs/screenshots/screen_held_hydro_sprayer.png) |
+| **Seed shop.** Buy seeds, sell the harvest and add greenhouse plots. | **Tool shed.** Look at a tool and press **E** to add it to the hotbar. |
+| ![Ripe crops marked READY in the greenhouse beds](docs/screenshots/garden_ripe.png) | ![The astronaut in the command hub under the dome tree](docs/screenshots/hub_tree.png) |
+| **Greenhouse.** Sow, water, and harvest when the crops are ready. | **Command hub.** The dome at the centre of the outpost. |
 
-### Interface
-
-![The HUD, shop, pause menu and home screen designs](tools/ui_mockups/approved_chakra.png)
-
-*The approved interface design: HUD, shop, pause menu and home screen, drawn over in-game captures. It is a design mockup, so the shipped HUD may differ (see [play-survival.md](docs/play-survival.md#the-hud)).*
-
-### The outpost
+### Out on the surface
 
 | | |
 | --- | --- |
-| ![The outpost exterior: a central dome with greenhouse, power and life-support wings](tools/blender/preview/v2_exterior.png) | ![The MR-01 rover parked beside the airlock](tools/blender/preview/rover_34.png) |
-| **The habitat.** A central dome with wings for agriculture, power, life support, the lab and more. | **MR-01 rover.** 50 km/h top speed and a 120 km battery range. It recharges on the pad. |
-| ![The greenhouse interior with its arched glass roof](tools/blender/preview/v2_greenhouse_interior.png) | ![A wing corridor leading to the Command-01 door](tools/blender/preview/v2_energy_interior.png) |
-| **Greenhouse.** Crops use water and power to produce food. | **Wing corridor.** Every wing connects back to the command hub. |
+| ![Driving the rover back to the garage at night, with the speed and battery panel](docs/screenshots/screen_rover.png) | ![The astronaut beside the rover and its tracks, with the outpost behind](docs/screenshots/terrain_tracks.png) |
+| **Rover.** 50 km/h top speed and a 120 km range. It recharges in the garage. | **Gale Crater at night.** The rover leaves tracks in the terrain. |
 
-### Tools and terrain
+![The pause menu with the controls and settings](docs/screenshots/screen_pause.png)
 
-![The 15 low-poly expedition tools](Task_assets/mars_tools_sheet.png)
-
-| | |
-| --- | --- |
-| ![Hillshade of the 1 m HiRISE terrain around Bradbury Landing](docs/data/gale_bradbury_1m.preview.png) | ![Hillshade of Gale Crater from the 200 m HRSC/MOLA model](docs/data/gale_crater_200m.preview.png) |
-| **1 m HiRISE terrain** around the outpost at Bradbury Landing. | **200 m HRSC/MOLA terrain** of Gale Crater at full 1:1 scale. |
+*The pause menu lists the controls and settings for volume, camera sensitivity, text size and HUD size.*
 
 ---
 
@@ -53,7 +46,7 @@ Marsivity is a Unity survival and mission-training game. You play an astronaut a
 - **Power tradeoffs.** Three power channels: *Life control*, *Temperature* and *Radiation shielding*. Solar panels produce electricity, and when you draw more than they produce, the batteries run down. A physical three-knob Arduino dashboard is also supported. → [docs/hardware.md](docs/hardware.md)
 - **Radiation.** Each sol's cosmic-ray dose comes from Curiosity RAD, and solar flares are replayed from NASA DONKI. Your total dose is tracked against the NASA-STD-3001 career limit.
 - **Weather and time.** Mars24 sets the sun's position, with a 20-minute day–night cycle. Weather includes clear skies, solar flares, dust storms, heat storms and cold nights. → [docs/data/weather-events.md](docs/data/weather-events.md)
-- **Food.** Plant, water and harvest leafy and staple crops. Crop water use is based on KSC Veggie / CEA estimates.
+- **Food.** Buy lettuce, tomato and watermelon seeds with credits, then sow, water and harvest them in the greenhouse. Eat the crops, or sell them to expand the greenhouse.
 - **Field science.** Survey science sites, mark them, drill cores and photograph them. Then analyze the cores in the lab to earn research points for upgrades. You can also send status reports to a simulated Houston.
 - **Real terrain.** Gale Crater at 1:1 scale, streamed in chunks from USGS HRSC/MOLA and HiRISE elevation data. → [docs/data/terrain-data.md](docs/data/terrain-data.md)
 - **Missions.** Choose a mission of one Martian month, half a year or a full year. Missions include warnings, save and load, and an end-of-mission debrief.
@@ -67,27 +60,36 @@ Marsivity is a Unity survival and mission-training game. You play an astronaut a
 3. Open `Assets/Scenes/Mars.unity` and press **Play**.
 4. Choose **Start mission**, then choose how long the mission lasts.
 
-If you have the packaged build, run `Artifacts/MarsOutpost/MarsOutpost.exe` and keep the rest of the build folder next to it.
+To make a standalone Windows build, choose **Mars → Build Survival Game** in Unity. It writes `Artifacts/MarsOutpost/MarsOutpost.exe`; keep the rest of that folder next to it.
 
 ## Controls
 
 | Control | Action |
 | --- | --- |
-| WASD / mouse | Move / look |
+| WASD / mouse | Walk / look |
 | Shift / Space | Sprint / jump |
-| 1–9, 0 / mouse wheel | Choose a tool |
-| Left click / R | Use the tool / its second action |
-| E | Pick up a tool; get in or out of the rover |
-| Q / B | Put the selected tool back / put all tools back (inside) |
-| F / G | Eat / drink |
-| X | Stop the current task |
-| Tab | Outpost console (power, tasks, field log, radio, learning) |
-| H | Daily task help |
-| P / Esc | Pause / pause menu |
+| Scroll | Camera zoom (first or third person) |
+| Ctrl | Shift lock on / off |
+| 1–3 | Choose a tool |
+| Left click / R | Use the tool / next seed |
+| E | Pick up, use or harvest; get in or out of the rover |
+| Q / B | Put the selected tool back / put all tools back |
+| P | Pause / resume |
 | F5 / F9 | Save / load |
-| F3 | Terrain data panel |
+| Esc | Menu / back |
+| In the rover | W / S drive, A / D steer, Space brake, E step out |
 
-The full guide, with the HUD, daily routine and every tool, is in [docs/play-survival.md](docs/play-survival.md).
+The pause menu (Esc) shows these controls in the game. More design notes are in [docs/play-survival.md](docs/play-survival.md).
+
+## Taking screenshots
+
+The game has a play-through mode that walks the astronaut through the outpost, uses the tools, plays the greenhouse loop and drives the rover. It saves screenshots and a `qa-result.txt` report, then quits. Build the game first (in Unity: **Mars → Build Survival Game**), then run:
+
+```bash
+.\Artifacts\MarsOutpost\MarsOutpost.exe --qa --qa-out="$PWD\docs\screenshots" -screen-width 1920 -screen-height 1080
+```
+
+Don't touch the mouse or keyboard while it runs.
 
 ## Repository layout
 
